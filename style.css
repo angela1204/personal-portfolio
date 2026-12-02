@@ -189,3 +189,33 @@ footer {
         font-size: 20px;
     }
 }
+
+/* A 版本：技能進度條 */
+
+.skill-item { /*每一項技能的容器*/
+    margin-bottom: 20px;
+}
+
+.skill-item p { 
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.skill-bar {    /*進度條的底色及外框*/
+    width: 100%;
+    height: 15px;
+    background-color: #dbe7f0;
+    border-radius: 10px;
+    overflow: hidden;   /*避免內容超出外框*/
+}
+
+.skill-level {  /*實際填滿的進度條*/
+    height: 100%;
+    background-color: #6485a5;
+    border-radius: 10px;
+    transition: background-color 0.3s;
+}
+
+.skill-level:hover {
+    background-color: #29465f;
+}
