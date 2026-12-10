@@ -219,3 +219,12 @@ footer {
 .skill-level:hover {
     background-color: #29465f;
 }
+.project-image {
+    width: 80%;
+    height: auto;
+    max-height: 180px;
+    object-fit: contain;
+    border-radius: 10px;
+    margin: 0 auto 10px;
+    display: block;
+}
